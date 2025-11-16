@@ -94,7 +94,6 @@ def send_command(arduino, cmd: str):
         print(f"向 Arduino 发送指令失败：{e}")
 
 def main():
-    """主程序入口"""
     cap = init_camera()
     arduino = init_arduino()
 
